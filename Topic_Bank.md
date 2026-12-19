@@ -1,87 +1,64 @@
+# Devengers Research Topic Bank
 
----
+**CCSFEN1L Software Engineering | BSCS241A | 2nd Term, A.Y. 2026–2027**
 
-## Midterm Laboratory Examination: Final Ranked Research Topics
+**Adviser:** Mr. Justin Macam  
+**Source laboratory:** Lab 01
 
-**Team:** Devengers
-**Section:** BSCS241A
-**Source Laboratory:** Lab 01 – Paradigm Scan and Toolchain Setup
+## Ranking Summary
 
-### Ranking Summary
+| Rank | Topic | Primary paradigm | Interest | Feasibility | Total |
+| --- | --- | --- | ---: | ---: | ---: |
+| 1 | AidTrack | AI Agents and Responsible AI | 5/5 | 4/5 | 9/10 |
+| 2 | HireSafe PH | Machine Learning | 4/5 | 3/5 | 7/10 |
+| 3 | Portion | Machine Learning | 4/5 | 3/5 | 7/10 |
 
-| Rank | Research Topic | Primary Paradigm | Interest | Feasibility | Total |
-| --- | --- | --- | --- | --- | --- |
-| 1 | AidTrack | AI Agents and Responsible AI | 5 | 4 | 9 |
-| 2 | HireSafe PH | Machine Learning | 4 | 3 | 7 |
-| 3 | Portion | Machine Learning | 4 | 3 | 7 |
+## Rank 1. AidTrack
 
-### Rank 1: AidTrack
+**AidTrack: A Human-Guided AI Agent for Dynamic Disaster Relief Donation Matching Under Uncertain Pledge Fulfillment**
 
-**Working Title:** AidTrack: A Human-Guided AI Agent for Dynamic Disaster Relief Donation Matching Under Uncertain Pledge Fulfillment
+We will test whether an agent that updates donation matches as pledges change can reduce unmet priority demand compared with deterministic matching. Relief coordinators will review the recommendations.
 
-**Primary Paradigm:** AI Agents and Responsible AI
+- **Data:** Generate 300 reproducible scenarios with requests, priorities, deadlines, and pledge fulfillment events.
+- **Compute:** Run both methods on identical events using Python and OR-Tools on a laptop.
+- **Metrics:** Unmet priority demand, allocation revisions, and constraint violations.
+- **Risk:** Unrealistic pledge assumptions could distort the results. We will test several fulfillment conditions and seek coordinator feedback.
 
-**Supporting Techniques:** Computational Optimization and Rule-Based Computing
+## Rank 2. HireSafe PH
 
-**Research Objective:** Evaluate whether uncertainty-aware, human-guided donation matching reduces unmet priority demand and unnecessary allocation revisions compared with deterministic matching.
+**HireSafe PH: An Uncertainty-Aware Machine Learning Approach for Screening Potentially Fraudulent Online Recruitment Advertisements in the Philippines**
 
-**Proposed Method:** Event-driven agent architecture, constrained optimization, rule-based validation, and human approval.
+We will test whether referring uncertain job ads for further review reduces false warnings while maintaining useful screening coverage.
 
-**Data Requirements:** Reproducible simulation scenarios involving relief requests, donation pledges, priority levels, and fulfillment events.
+- **Data:** Check reuse terms for the 17,880 EMSCAD ads. Seek 200 independently verified Philippine ads covering both legitimate and fraudulent postings. Remove personal details and reserve the local ads for testing.
+- **Compute:** Use TF-IDF, logistic regression, and a calibrated support vector machine on a laptop or Google Colab CPU. Set deferral thresholds on validation data.
+- **Metrics:** Precision, recall, false-positive rate, and the trade-off between prediction error and coverage.
+- **Risk:** Reliable local labels may be scarce. We will check data access early and exclude disputed labels.
 
-**Evaluation Metrics:** Unmet priority demand, allocation revisions, and constraint violations.
+## Rank 3. Portion
 
-**Biggest Risk:** Unrealistic assumptions about donation pledge fulfillment.
+**Portion: Machine Learning-Based Demand Forecasting and Adaptive Batch Preparation Optimization for University Cafeterias**
 
-### Rank 2: HireSafe PH
+We will test whether adjusting meal batches during the day reduces unsold portions without increasing unmet demand compared with fixed daily preparation.
 
-**Working Title:** HireSafe PH: An Uncertainty-Aware Machine Learning Approach for Screening Potentially Fraudulent Online Recruitment Advertisements in the Philippines
+- **Data:** Request written permission to use 60 operating days of preparation records, time-stamped sales, leftovers, stockouts, and schedules for selected meals. Exclude customer identifiers.
+- **Compute:** Compare historical averages with random forest forecasts on a laptop. Test on later dates and simulate batch decisions under cooking constraints.
+- **Metrics:** Forecasting error, unsold portions, and unmet meal demand.
+- **Risk:** Sales can understate demand when meals sell out. We will record stockout times and observable unmet requests.
 
-**Primary Paradigm:** Machine Learning
+## Ranking Rationale
 
-**Supporting Techniques:** Natural Language Processing and Selective Classification
+AidTrack builds on our existing application and lets us test donation matching through simulations with human oversight. HireSafe PH scored higher in the preliminary Lab 01 assessment, but AidTrack depends less on external data. We would switch to HireSafe PH if we cannot establish credible simulation assumptions and can obtain verified recruitment ads.
 
-**Research Objective:** Evaluate whether selective classification reduces incorrect automated warnings while maintaining useful screening coverage.
+## Team Contributions
 
-**Proposed Method:** TF-IDF, Logistic Regression, Support Vector Machine, confidence calibration, and selective classification.
-
-**Data Requirements:** EMSCAD and independently verified Philippine recruitment advertisements, subject to data access and reuse permissions.
-
-**Evaluation Metrics:** Precision, recall, false-positive rate, and risk-coverage performance.
-
-**Biggest Risk:** Insufficient reliably labeled Philippine recruitment advertisements.
-
-### Rank 3: Portion
-
-**Working Title:** Portion: Machine Learning-Based Demand Forecasting and Adaptive Batch Preparation Optimization for University Cafeterias
-
-**Primary Paradigm:** Machine Learning
-
-**Supporting Technique:** Computational Optimization
-
-**Research Objective:** Evaluate whether demand forecasting and adaptive batch preparation reduce unsold portions without increasing unmet meal demand.
-
-**Proposed Method:** Historical-average forecasting, Random Forest Regression, and constrained batch preparation optimization.
-
-**Data Requirements:** Cafeteria preparation, sales, leftover, stockout, and schedule records, subject to written permission.
-
-**Evaluation Metrics:** Mean absolute error, unsold portions, and unmet meal demand.
-
-**Biggest Risk:** Insufficient operational records and unobserved demand during stockouts.
-
-### Ranking Rationale
-
-AidTrack is the team's first choice because it builds on an existing application while addressing the specific computational problem of uncertain donation fulfillment. Its proposed approach can be evaluated through reproducible simulations while preserving human oversight over allocation decisions.
-
-### Team Contributions
-
-| Member | Role | Significant Contribution |
+| Member | Role | Contribution |
 | --- | --- | --- |
-| Arce, Janry M. | Project Lead / Scrum Master | Research direction, topic refinement, and documentation |
-| Tadia, Beneath | Technical Lead | Research topic ideation and development |
-| Custodio, Crisbel | Research Lead | Research topic exploration and refinement |
+| Arce, Janry M. | Project Lead / Scrum Master | Refined and documented the proposals. |
+| Tadia, Beneath | Research Lead | Helped identify and refine research topics. |
+| Custodio, Crisbel | Technical Lead | Helped identify and refine research topics. |
 
-### Submission Documents
+## Submission Documents
 
-- [Topic Bank Submission PDF](docs/bscs241a-devengers-topicbank.pdf)
-- [LaTeX Source File](docs/bscs241a-devengers-topicbank.tex)
+- [Topic Bank PDF with references](docs/BSCS241A___Devengers_Topic_Bank%201.pdf)
+- [LaTeX source](docs/bscs241a-devengers-topicbank.tex)
